@@ -1,0 +1,19 @@
+IDE utilizada: Visual Studio Code (VSCode)
+
+Passo a passo para rodar o projeto:
+1) Instale o Go (versao 1.22 ou superior).
+2) Abra a pasta do projeto no VSCode: c:\Users\12265587630\Desktop\trabalho-compiladores\emoticode
+3) Abra o terminal integrado do VSCode (PowerShell).
+4) Execute:
+   go mod tidy
+   go run .
+
+Observacoes:
+- A interface grafica foi feita com Fyne.
+- No Windows, pode ser necessario instalar um compilador C (MSYS2 + mingw-w64) para o Fyne.
+- Exemplo de codigo-fonte: examples\exemplo.emj
+
+Como usar a interface:
+- "Abrir Arquivo": carrega um arquivo .emj/.emo/.txt
+- "Analisar": gera tokens e erros lexicos com linha e coluna
+- "Salvar Saida": grava tokens e erros em um arquivo .txt
